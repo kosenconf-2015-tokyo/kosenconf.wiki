@@ -1,9 +1,14 @@
-## 議題（司会用メモ）
+### 決定した情報
+
+- [公式webサイトに載せるような情報](公式webサイトに載せるような情報)
+- [運営に関する決定情報](運営に関する決定情報)
+
+### 議題（司会用メモ）
 
 - [20150811キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/plan001_20150811)
 
-## 議事録
+### 議事録
 - [20150811キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/meeting001_20150811)
 
-## 過去資料
+### 過去資料
 - [新春カンファの時の資料集](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/%E6%96%B0%E6%98%A5%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1%E3%81%AE%E6%99%82%E3%81%AE%E8%B3%87%E6%96%99%E9%9B%86)
