@@ -5,12 +5,12 @@
 
 ### 議題（司会用メモ）
 
-- [20150811 第一回キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/plan001_20150811)
-- [20150906 第ニ回ミーティング](20150906ミーティング)
+- [20150811 第一回MTG](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/plan001_20150811)
+- [20150906 第ニ回MTG](20150906ミーティング)
 
 ### 議事録
-- [20150811 第一回キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/meeting001_20150811)
-- [20150906 第二回ミーティング](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting002_20150906)
+- [20150811 第一回MTG](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/meeting001_20150811)
+- [20150906 第ニ回MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting002_20150906)
 
 ### 企画
 
