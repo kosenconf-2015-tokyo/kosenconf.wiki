@@ -10,6 +10,7 @@
 
 ### 議事録
 - [20150811キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/meeting001_20150811)
+- [20150906ミーティング](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting002_20150906)
 
 ### 企画
 
