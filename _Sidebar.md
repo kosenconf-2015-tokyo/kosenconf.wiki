@@ -6,7 +6,7 @@
 ### 議題（司会用メモ）
 
 - [20150811キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/plan001_20150811)
-- [20150906キックオフ](20150906ミーティング)
+- [20150906ミーティング](20150906ミーティング)
 
 ### 議事録
 - [20150811キックオフ](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/meeting001_20150811)
