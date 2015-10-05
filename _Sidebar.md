@@ -3,14 +3,7 @@
 - [公式webサイトに載せるような情報](公式webサイトに載せるような情報)
 - [運営に関する決定情報](運営に関する決定情報)
 
-### 議題（司会用メモ）
-
-- [20150811 第一回MTG](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/plan001_20150811)
-- [20150906 第ニ回MTG](20150906ミーティング)
-
-### 議事録
-- [20150811 第一回MTG](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/meeting001_20150811)
-- [20150906 第ニ回MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting002_20150906)
+### [MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/MTG)
 
 ### 企画
 
