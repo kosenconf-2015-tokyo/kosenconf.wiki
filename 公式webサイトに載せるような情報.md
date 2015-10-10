@@ -100,20 +100,20 @@
 |:-----|:----:|
 | [なっちゃん](https://twitter.com/marin72_com) | 実行委員長 |
 | [うなすけ](https://twitter.com/yu_suke1994) | 実行副委員長・助っ人 |
-| [るーく](https://twitter.com/RooandQoo) | 未定 |
-| [とちくじ](https://twitter.com/tochikuji) | 未定 |
-| [スズヨシ](https://twitter.com/suzuyoshi9) | 未定 |
-| [まっくん](https://twitter.com/mactkg) | 未定 |
-| [かじき](https://twitter.com/kaziki2) | 未定 |
+| [るーく](https://twitter.com/RooandQoo) | 企画(夢これ) |
+| [とちくじ](https://twitter.com/tochikuji) | 複数トラック発表 |
+| [スズヨシ](https://twitter.com/suzuyoshi9) | 一般発表・LT・ネットワーク設営・配信 |
+| [まっくん](https://twitter.com/mactkg) | 企画(夢これ) |
+| [かじき](https://twitter.com/kaziki2) | 受付・広報 |
 | [かわたそ](https://twitter.com/kawataso) | ネットワーク設営・配信 |
-| [ありたそ](https://twitter.com/alitaso345) | 未定 | 
-| [べーた](https://twitter.com/beta_chelsea) | 未定 |
-| [いちごオレ](https://twitter.com/ichigo_o_re) | 未定 | 
-| [mktakuya](https://twitter.com/mktakuya) | 未定 |
-| [あそなす](https://twitter.com/asonas) | 未定 |
-| [くりむぞん](https://twitter.com/crimsonwoods) | 未定 |
-| [はるかさん](https://twitter.com/harukasan) | 未定 |
-| [cathy044](https://twitter.com/cathy044) | 未定 |
+| [ありたそ](https://twitter.com/alitaso345) | 懇親会 | 
+| [べーた](https://twitter.com/beta_chelsea) | 一般発表・LT |
+| [いちごオレ](https://twitter.com/ichigo_o_re) | 複数トラック発表 | 
+| [mktakuya](https://twitter.com/mktakuya) | 企画(アイスブレイク) |
+| [あそなす](https://twitter.com/asonas) | 会場設営 |
+| [くりむぞん](https://twitter.com/crimsonwoods) | 企画(アイスブレイク) |
+| [はるかさん](https://twitter.com/harukasan) | 会計・物品 |
+| [cathy044](https://twitter.com/cathy044) | 受付・広報 |
 
 ## 担当
 
