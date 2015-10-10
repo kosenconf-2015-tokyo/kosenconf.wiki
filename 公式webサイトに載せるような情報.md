@@ -40,7 +40,7 @@
 | 10:00-10:30 | 受付開始・入場 |
 | 10:30-10:35 | 複数トラック発表の企画説明 |
 | 10:35-10:40 | 移動 |
-| 10:40-12:00 | [複数トラック発表(20分 x 4周)](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/%E8%A4%87%E6%95%B0%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E7%99%BA%E8%A1%A8) |
+| 10:40-12:00 | [複数トラック発表(20分 x 4周)](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/track) |
 | 12:00-13:00 | お昼ごはん |
 | 13:00-13:55 | 一般講演(シングルトラック/25分 x2) |
 | 13:55-14:05 | 休憩 |
@@ -68,7 +68,7 @@
 
 ## 一般発表(複数トラック/15分)
 
-- [Wikiでまとめてます](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/%E8%A4%87%E6%95%B0%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF%E7%99%BA%E8%A1%A8)
+- [Wikiでまとめてます](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/track)
 
 ## 一般講演(大講義室で全員で聞く)
 
