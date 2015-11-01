@@ -16,6 +16,7 @@
 - [会計・物品]()
 - [会場設営](setup)
 - [懇親会](konshinkai)
+- [デザイン](design)
 
 ### メモ
 - [実行委員長が勝手に残すメモ](memo_nadoyama)
