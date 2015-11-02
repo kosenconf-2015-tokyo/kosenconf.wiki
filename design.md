@@ -5,10 +5,10 @@
 ### done
 
 * [ポスター](https://www.dropbox.com/s/o3xac84s2s28zh6/100%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1.pdf?dl=0)
+* [チラシ(一旦KOF用??流用効きそう)](https://www.dropbox.com/s/2dqs1ynjrccdqwv/kof_flyer.pdf?dl=0)
 
 ### doing / to do
 
-* チラシ(一旦KOF用??流用効きそう)
 * KOF用ブース展示ポスター( @denari01 )
 * スタッフパーカー(??)
 * 公式ステッカー
