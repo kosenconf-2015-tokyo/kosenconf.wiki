@@ -9,7 +9,7 @@
 
 - [アイスブレイク](icebreak)
 - [夢これ](yumekore)
-- [複数トラック発表](track)
+- [複数トラック発表](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/2d_multitrack)
 - [一般発表・LT](LT)
 - [受付](uketuke)
 - [広報](kouhou)
