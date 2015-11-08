@@ -13,7 +13,7 @@
 - [一般発表・LT](LT)
 - [受付](uketuke)
 - [広報](kouhou)
-- [会計・物品]()
+- [会計・物品](resources)
 - [会場設営](setup)
 - [懇親会](konshinkai)
 - [デザイン](design)
