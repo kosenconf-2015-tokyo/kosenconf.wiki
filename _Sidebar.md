@@ -17,6 +17,7 @@
 - [会場設営](setup)
 - [懇親会](konshinkai)
 - [デザイン](design)
+- [会場ネット・配信](net_and_cast)
 
 ### メモ
 - [実行委員長が勝手に残すメモ](memo_nadoyama)
