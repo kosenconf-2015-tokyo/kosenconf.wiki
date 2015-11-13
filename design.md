@@ -9,7 +9,6 @@
 
 ### doing / to do
 
-* KOF用ブース展示ポスター( @denari01 )
 * 公式ステッカー( @kaziki2 )
 * スタッフパーカー( @kaziki2 )
 * アイコンステッカー( @denari01 )
