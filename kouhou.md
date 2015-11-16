@@ -5,9 +5,9 @@
 * プレス配信[11/16目標：変更するかも]
 * facebookページ告知[11/15完了]
 * twitter宣伝[その都度]
-    -発表者募集
-    -参加者募集
-    -KCFundsの情報
+ + 発表者募集
+ + 参加者募集
+ + KCFundsの情報
 * doorkeeperでkosenconfグループに宣伝メール
 
 
