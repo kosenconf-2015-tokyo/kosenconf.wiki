@@ -13,10 +13,10 @@
 - [一般発表・LT](LT)
 - [受付](uketuke)
 - [広報](kouhou)
+- [デザイン](design)
 - [会計・物品](resources)
 - [会場設営](setup)
 - [懇親会](konshinkai)
-- [デザイン](design)
 - [会場ネット・配信](net_and_cast)
 
 ### その他
