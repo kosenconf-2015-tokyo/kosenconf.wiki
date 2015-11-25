@@ -4,6 +4,7 @@
 - [運営に関する決定情報](運営に関する決定情報)
 
 ### [MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/MTG)
+- [次回20151126](plan006_20151126)
 
 ### 企画
 
