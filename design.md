@@ -6,9 +6,9 @@
 
 * [ポスター](https://www.dropbox.com/s/o3xac84s2s28zh6/100%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1.pdf?dl=0)
 * [チラシ(一旦KOF用??流用効きそう)](https://www.dropbox.com/s/2dqs1ynjrccdqwv/kof_flyer.pdf?dl=0)
-* [スライドテンプレ2種( @denari01 11/17 )](https://www.dropbox.com/sh/qgpur2nnrbqjkju/AADviLKWKscgIDDs6aVsh_UQa?dl=0)
+* [スライドテンプレ2種](https://www.dropbox.com/sh/qgpur2nnrbqjkju/AADviLKWKscgIDDs6aVsh_UQa?dl=0)
     + 今のところkeynote形式のみ
-* [公式ステッカー( @kaziki2 11/30 )](https://www.dropbox.com/s/std49lcplpl2gb7/%E5%85%AC%E5%BC%8F%E3%82%B7%E3%83%BC%E3%83%AB.ai?dl=0)
+* [公式ステッカー](https://www.dropbox.com/s/std49lcplpl2gb7/%E5%85%AC%E5%BC%8F%E3%82%B7%E3%83%BC%E3%83%AB.ai?dl=0)
 
 ### doing / to do
 
