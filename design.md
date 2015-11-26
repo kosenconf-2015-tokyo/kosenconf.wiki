@@ -6,15 +6,16 @@
 
 * [ポスター](https://www.dropbox.com/s/o3xac84s2s28zh6/100%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1.pdf?dl=0)
 * [チラシ(一旦KOF用??流用効きそう)](https://www.dropbox.com/s/2dqs1ynjrccdqwv/kof_flyer.pdf?dl=0)
+* [スライドテンプレ2種( @denari01 11/17 )](https://www.dropbox.com/sh/qgpur2nnrbqjkju/AADviLKWKscgIDDs6aVsh_UQa?dl=0)
+    + 今のところkeynote形式のみ
+* [公式ステッカー( @kaziki2 11/30 )](https://www.dropbox.com/s/std49lcplpl2gb7/%E5%85%AC%E5%BC%8F%E3%82%B7%E3%83%BC%E3%83%AB.ai?dl=0)
 
 ### doing / to do
 
-* 公式ステッカー( @kaziki2 11/30 )
 * スタッフパーカー( @kaziki2 12/10 )
-* スライドテンプレ2種( @denari01 11/17 )
-* 名札 ( @denari01 11/23 )
-* 身分シール(??) ( @denari01 11/23 )
-* 日本地図 ( @denari01 11/25 )
+* 名札 ( @denari01 11/23 いまブラッシュアップ中 )
+* 身分シール(??) ( @denari01 11/23 いまブラッシュアップ中 )
+* 日本地図 ( @denari01 11/25 (忘れてた...orz) )
 * タイムテーブル用フライヤー( @denari01 12/4 )
 * 構内案内看板( @denari01 12/10 )
 * アイコンステッカー( @denari01 12/17 )
@@ -26,12 +27,13 @@
 * 100カンファのステッカー
 * 懇親会などで、交換をして楽しめる(コミュニケーションのきっかけとなる)ように、複数種類のステッカーを作ると面白そう。
     + 6枚とか集めて、1つのデザインが完成するなど、更に面白そう
+* 普通のステッカーになりました。
 
 ### アイコンステッカー
 
 * 各位のアイコンをステッカーにして、名札に貼ってもらう
     + SNSでの交流の促進
-* **現在ありたそと相談中**
+* これはやるっぽい
 
 ### パーカー
 
