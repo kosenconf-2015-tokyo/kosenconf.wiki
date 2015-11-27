@@ -44,10 +44,11 @@
 | 12:00-13:00 | お昼ごはん | |
 | 13:00-13:55 | 一般講演(シングルトラック/25分 x2) | 202 |
 | 13:55-14:05 | 休憩 | |
-| 14:05-15:10 | LT(x10) | 202 | 
-| 15:10-15:20 | クロージング | 202 |
-| 15:20-15:30 | 写真撮影 | 202 |
-| 15:30 | 参加者解散 | |
+| 14:05-15:10 | LT(x10) | 202 |
+| 15:10-15:20 | 宣伝・告知 | 202 | 
+| 15:20-15:30 | クロージング | 202 |
+| 15:30-15:40 | 写真撮影 | 202 |
+| 15:40 | 参加者解散 | |
 
 <br>
 
@@ -99,7 +100,7 @@
 | 名前 | 担当 |
 |:-----|:----:|
 | [なっちゃん](https://twitter.com/marin72_com) | 実行委員長 |
-| [うなすけ](https://twitter.com/yu_suke1994) | 実行副委員長 |
+| [うなすけ](https://twitter.com/yu_suke1994) | 実行副委員長 / アイスブレイク |
 | [べーた](https://twitter.com/beta_chelsea) | 一般発表・LT |
 | [スズヨシ](https://twitter.com/suzuyoshi9) | 一般発表・LT / ネットワーク設営・配信 |
 | [るーく](https://twitter.com/RooandQoo) | 夢これ |
@@ -107,7 +108,6 @@
 | [いちごオレ](https://twitter.com/ichigo_o_re) | 複数トラック発表 |
 | [とちくじ](https://twitter.com/tochikuji) | 複数トラック発表 / 会場設営 |
 | [くりむぞん](https://twitter.com/crimsonwoods) | アイスブレイク |
-| [mktakuya](https://twitter.com/mktakuya) | アイスブレイク |
 | [ありたそ](https://twitter.com/alitaso346) | 懇親会 |
 | [かたつむり](https://twitter.com/cathy044) | 受付・広報 |
 | [かじき](https://twitter.com/kaziki2) | 受付・広報 |
