@@ -9,13 +9,14 @@
 * [スライドテンプレ2種](https://www.dropbox.com/sh/qgpur2nnrbqjkju/AADviLKWKscgIDDs6aVsh_UQa?dl=0)
     + 今のところkeynote形式のみ
 * [公式ステッカー](https://www.dropbox.com/s/std49lcplpl2gb7/%E5%85%AC%E5%BC%8F%E3%82%B7%E3%83%BC%E3%83%AB.ai?dl=0)
+* [日本地図](https://www.dropbox.com/s/blc30nai5nslvtp/kosen_map.pdf?dl=0)
 
 ### doing / to do
 
 * スタッフパーカー( @kaziki2 12/10 )
 * 名札 ( @denari01 11/23 いまブラッシュアップ中 )
 * 身分シール(??) ( @denari01 11/23 いまブラッシュアップ中 )
-* 日本地図 ( @denari01 11/25 (忘れてた...orz) )
+* 夢これ便箋( @denari01 12/4 )
 * タイムテーブル用フライヤー( @denari01 12/4 )
 * 構内案内看板( @denari01 12/10 )
 * アイコンステッカー( @denari01 12/17 )
