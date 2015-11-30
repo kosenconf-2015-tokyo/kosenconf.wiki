@@ -7,7 +7,7 @@
 * twitter宣伝[その都度]
  + 発表者募集
  + 参加者募集
- + KCFundsの情報
+ + ~~KCFundsの情報~~
 * ~~doorkeeperでkosenconfグループに宣伝メール~~
 
 
