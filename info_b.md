@@ -3,7 +3,7 @@
 ## 撮影した写真
 
 - [なっちゃんが撮影](https://www.dropbox.com/sh/yvk52aoe4z6g3si/AABDOG0hfqMt8xVm6M4PmSqGa?dl=0)
-- かたつむりさんが撮影も載せたいなーと思っている（今聞いている）
+- かたつむりさんが撮影したのもURL載せたいなーと思っている（一応公開になるので今聞いてます）
 - [とちくじが撮影](http://tochikuji.com/2015.tar.gz)
 
 ## ピロティ（1階の受付部分）
