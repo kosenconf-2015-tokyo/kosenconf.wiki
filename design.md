@@ -1,5 +1,18 @@
 # デザイン
 
+```
+入稿完了♪
+　　入稿完了♪
+　　　　　ﾖｲﾖｲﾖｲﾖｲ
+
+　♪ ／|　 ／|　 ／|
+♪ ∠_ノ ∠_ノ ∠_ノ
+〈(･∀･)ﾉ･∀･)ﾉ･∀･)ﾉ
+`└|==|┘|==|┘|==|┘
+　〈 〈 〈 〈 〈 〈
+　　￣　　￣　　￣
+```
+
 ## タスク
 
 ### done
@@ -10,16 +23,17 @@
     + 今のところkeynote形式のみ
 * [公式ステッカー](https://www.dropbox.com/s/std49lcplpl2gb7/%E5%85%AC%E5%BC%8F%E3%82%B7%E3%83%BC%E3%83%AB.ai?dl=0)
 * [日本地図](https://www.dropbox.com/s/blc30nai5nslvtp/kosen_map.pdf?dl=0)
+* [スタッフパーカー](https://www.dropbox.com/s/9hs93k9t9f1txvl/%E3%83%91%E3%83%BC%E3%82%AB%E3%83%BC.ai?dl=0)
+* [名札](https://www.dropbox.com/s/xhc40jv48s1p0ls/namecard.ai?dl=0)
+* [身分シール](https://www.dropbox.com/s/fjhenglmrkvcffh/job_stecker.ai?dl=0)
+* [夢これ便箋](https://www.dropbox.com/s/thezoroz41ctt19/yumecolletter.ai?dl=0)
+* [タイムテーブル用フライヤー](https://www.dropbox.com/s/ohupus63pzd002i/leaflet_2.pdf?dl=0)
 
 ### doing / to do
 
-* スタッフパーカー( @kaziki2 12/10 )
-* 名札 ( @denari01 11/23 いまブラッシュアップ中 )
-* 身分シール(??) ( @denari01 11/23 いまブラッシュアップ中 )
-* 夢これ便箋( @denari01 12/4 )
-* タイムテーブル用フライヤー( @denari01 12/4 )
-* 構内案内看板( @denari01 12/10 )
+* 構内案内看板( @denari01 12/10 未完了ですほんとすみません...間に合いはします。 )
 * アイコンステッカー( @denari01 12/17 )
+* 腕章( @denari01 12/14 )
 
 ## 各タスク詳細
 
