@@ -25,6 +25,7 @@
 - [実行委員長が勝手に残すメモ](memo_nadoyama)
 - [アンチハラスメントポリシー](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/%E3%82%A2%E3%83%B3%E3%83%81%E3%83%8F%E3%83%A9%E3%82%B9%E3%83%A1%E3%83%B3%E3%83%88%E3%83%9D%E3%83%AA%E3%82%B7%E3%83%BC%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6(tochikuji))
 - [B棟について](info_b)
+- [当日の仕事](work)
 
 ### 過去資料
 - [新春カンファの時の資料集](https://github.com/kosenconf-2016-tokyo/kosenconf/wiki/%E6%96%B0%E6%98%A5%E3%82%AB%E3%83%B3%E3%83%95%E3%82%A1%E3%81%AE%E6%99%82%E3%81%AE%E8%B3%87%E6%96%99%E9%9B%86)
