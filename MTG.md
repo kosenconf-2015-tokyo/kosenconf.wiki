@@ -16,3 +16,4 @@
 - [第四回 20151027](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting004_20151027)
 - [第五回 20151110](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting005_20151110)
 - [第六回 20151126](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting006_20151126)
+- [第六回 20151214](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting007_20151214)
