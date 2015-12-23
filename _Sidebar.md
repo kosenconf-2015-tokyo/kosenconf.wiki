@@ -9,6 +9,7 @@
 
 ### [MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/MTG)
 - [最終MTG議題](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/plan007_20151214)
+- [最終MTG内容](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting007_20151214)
 
 ### 企画
 
