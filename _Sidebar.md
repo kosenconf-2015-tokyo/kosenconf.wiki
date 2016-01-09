@@ -8,6 +8,7 @@
 - [keep](keep)
 - [ploblem](ploblem)
 - [try](try)
+- [アンチハラスメントポリシー](anti_harassment_policy)
 - [1日目振り返り](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/1day_kpt)
 
 ### [MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/MTG)
