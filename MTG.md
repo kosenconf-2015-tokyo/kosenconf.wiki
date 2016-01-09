@@ -19,3 +19,7 @@
 - [第六回 20151126](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting006_20151126)
 - [第七回 20151214](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting007_20151214)
 - [振り返り 20160109](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/meeting008_20160109)
+
+## 1日目終了後
+
+- (1日目振り返り[https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/1day_kpt]
