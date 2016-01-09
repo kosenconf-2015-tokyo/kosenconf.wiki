@@ -7,7 +7,7 @@
 - [第五回 20151110](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/plan005_20151110)
 - [第六回 20151126](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/plan006_20151126)
 - [第七回 20151214](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/plan007_20151214)
-- [振り返り 20160109](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/plan008_20151214)
+- [振り返り 20160109](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/plan008_20160109)
 
 ## 議事録
 
