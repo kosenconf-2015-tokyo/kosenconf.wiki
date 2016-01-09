@@ -22,4 +22,4 @@
 
 ## 1日目終了後
 
-- (1日目振り返り)[https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/1day_kpt]
+- [1日目振り返り](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/1day_kpt)
