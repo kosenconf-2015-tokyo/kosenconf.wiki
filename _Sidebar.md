@@ -9,6 +9,7 @@
 - [ploblem](ploblem)
 - [try](try)
 - [アンチハラスメントポリシー](anti_harassment_policy)
+- [100カンファアンケート結果](https://docs.google.com/spreadsheets/d/1QLurXuYn3JOR1YXVhVcFzqaeQEO5fRP2wbFSiX8X2LY/edit#gid=0)
 - [1日目振り返り](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/1day_kpt)
 
 ### [MTG](https://github.com/kosenconf-2015-tokyo/kosenconf/wiki/MTG)
